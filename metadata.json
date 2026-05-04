@@ -1,0 +1,10 @@
+{
+  "name": "Ventus Ultra POS V2.0",
+  "description": "Enterprise-grade tablet-first POS for Malaysian spa & massage businesses. Includes 12 integrated modules: Real-time Room Monitoring, Multi-staff Commission Split, Voucher Audit Trail, Member Wallets, and Business Analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
